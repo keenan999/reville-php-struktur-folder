@@ -1,0 +1,5 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?:config|database|includes|data|storage)(?:/|$) - [F,NC,L]
+RewriteRule (^|/)\. - [F,L]
+RewriteRule ^(?:README\.md|router\.php|.*\.bat)$ - [F,NC,L]
